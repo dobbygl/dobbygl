@@ -1,23 +1,23 @@
-# ¡Hola! 👋 Soy @dobbygl
+# Hola, soy @dobbygl
 
 Soy un builder enfocado en automatización, productividad y sistemas útiles para el día a día.
 
-## 🚀 En qué trabajo
+## En qué trabajo
 - Automatización de flujos y tareas repetitivas
 - Herramientas con IA para uso práctico
 - Organización de información y procesos
 
-## 🧰 Stack
+## Stack
 - JavaScript / TypeScript
 - Node.js
 - GitHub Actions
 - APIs y automatización
 
-## 📌 Objetivo
+## Objetivo
 Crear herramientas simples que ahorren tiempo y reduzcan fricción.
 
-## 📫 Contacto
+## Contacto
 - GitHub Issues o Discussions en mis repos
 
 ---
-⭐ Gracias por pasar por mi perfil
+Gracias por pasar por mi perfil
